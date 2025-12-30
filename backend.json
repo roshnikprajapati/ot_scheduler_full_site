@@ -1,0 +1,76 @@
+{
+  "operations": [
+    {
+      "patient": "Rohan Sharma",
+      "type": "Appendix Removal",
+      "ot": 1,
+      "doctor": "Dr. Mehta"
+    },
+    {
+      "patient": "Anjali Verma",
+      "type": "Gallbladder Surgery",
+      "ot": 2,
+      "doctor": "Dr. Rathod"
+    },
+    {
+      "patient": "Kiran Patel",
+      "type": "Knee Replacement",
+      "ot": 5,
+      "doctor": "Dr. Kulkarni"
+    },
+    {
+      "patient": "Rita Devi",
+      "type": "Heart Bypass Surgery",
+      "ot": 3,
+      "doctor": "Dr. Kapoor"
+    },
+    {
+      "patient": "Sameer Khan",
+      "type": "Brain Tumor Removal",
+      "ot": 4,
+      "doctor": "Dr. Nair"
+    },
+    {
+      "patient": "Meera Joshi",
+      "type": "Cataract Surgery",
+      "ot": 6,
+      "doctor": "Dr. Sharma"
+    },
+    {
+      "patient": "Amit Singh",
+      "type": "Spine Surgery",
+      "ot": 7,
+      "doctor": "Dr. Shukla"
+    },
+    {
+      "patient": "Sneha Yadav",
+      "type": "Cesarean Delivery",
+      "ot": 8,
+      "doctor": "Dr. Banerjee"
+    },
+    {
+      "patient": "Pooja Rathore",
+      "type": "Kidney Transplant",
+      "ot": 9,
+      "doctor": "Dr. Iyer"
+    },
+    {
+      "patient": "Rahul Desai",
+      "type": "Hand Fracture Repair",
+      "ot": 10,
+      "doctor": "Dr. Fernandes"
+    },
+    {
+      "patient": "Divya Menon",
+      "type": "Liver Surgery",
+      "ot": 11,
+      "doctor": "Dr. Mohan"
+    },
+    {
+      "patient": "Deepak Chavan",
+      "type": "Plastic Surgery - Skin Graft",
+      "ot": 12,
+      "doctor": "Dr. Shetty"
+    }
+  ]
+}

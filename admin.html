@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - OT Scheduler</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Firebase v8 -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- HEADER -->
+        <header class="hero">
+            <h1>Admin Dashboard</h1>
+            <p>Manage surgery entries, assign OT rooms, and track hospital operations.</p>
+        </header>
+
+        <!-- ADD SURGERY FORM -->
+        <section>
+            <h2>Add New Surgery</h2>
+
+            <form id="add-op" class="admin-form">
+
+                <div class="form-group">
+                    <label>Patient Name</label>
+                    <input type="text" id="patient" placeholder="Enter Patient Name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Operation Type</label>
+                    <input type="text" id="type" placeholder="Enter Operation Type" required>
+                </div>
+
+                <div class="form-group">
+                    <label>OT Room Number</label>
+                    <input type="number" id="ot" placeholder="Example: 2" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Doctor / Surgeon</label>
+                    <input type="text" id="doctor" placeholder="Enter Doctor Name" required>
+                </div>
+
+                <button type="submit">Add Surgery</button>
+            </form>
+        </section>
+
+        <br>
+
+        <!-- SHOW SURGERIES -->
+        <section>
+            <h2>All Scheduled Surgeries</h2>
+            <div id="adminOpsList">
+                <p>Loading surgeries...</p>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
